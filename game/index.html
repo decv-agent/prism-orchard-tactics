@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism Orchard — turn-based tactics</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-gem">◆</span> PRISM ORCHARD</div>
+    <div id="mission-label">Mission 1 · First Light Rows</div>
+    <div id="turn-rail" title="Turn order"></div>
+    <div id="round-label">Round 1</div>
+  </header>
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="760" height="608"></canvas>
+      <div id="overlay"></div>
+    </section>
+    <aside id="panel">
+      <div id="objective" class="card"></div>
+      <div id="unit-card" class="card"></div>
+      <div id="forecast" class="card"></div>
+      <div id="actions">
+        <button id="btn-attack">⚔ Attack <kbd>1</kbd></button>
+        <button id="btn-ability">✦ Ability <kbd>2</kbd></button>
+        <button id="btn-wait">⛨ Wait <kbd>W</kbd></button>
+        <button id="btn-undo">↩ Undo move <kbd>U</kbd></button>
+        <button id="btn-danger">☠ Danger zone <kbd>D</kbd></button>
+        <button id="btn-end" class="primary">End turn <kbd>E</kbd></button>
+      </div>
+      <div id="log" class="card"></div>
+      <div id="hint">Click a keeper · blue = move · red = attack range · ! = enemy intent · arrows + Enter work too · Tab cycles keepers</div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main-game.js"></script>
+</body>
+</html>
